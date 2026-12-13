@@ -1,0 +1,16 @@
+NEXO STUDIO — PROJETO DEMONSTRATIVO
+
+Como abrir:
+1. Extraia os arquivos do ZIP.
+2. Abra a pasta no Visual Studio Code.
+3. Abra o arquivo index.html no navegador (ou use a extensão Live Server).
+
+Arquivos:
+- index.html: estrutura e conteúdo do site
+- style.css: identidade visual e layout responsivo
+- script.js: menu mobile, ano automático e validação demonstrativa do formulário
+
+IMPORTANTE:
+Este é um projeto conceitual para portfólio. Os três projetos exibidos são fictícios.
+O formulário demonstra validação no navegador, mas ainda não envia mensagens para um e-mail ou servidor.
+Antes de apresentar como trabalho final de cliente, personalize marca, textos, contatos e conecte o formulário a um serviço/backend.
